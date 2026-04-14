@@ -39,6 +39,7 @@ from bfcl_eval.model_handler.local_inference.deepseek_reasoning import (
 )
 from bfcl_eval.model_handler.local_inference.falcon_fc import Falcon3FCHandler
 from bfcl_eval.model_handler.local_inference.gemma import GemmaHandler
+from bfcl_eval.model_handler.local_inference.gemma4 import Gemma4Handler
 from bfcl_eval.model_handler.local_inference.functiongemma import FunctionGemmaHandler
 from bfcl_eval.model_handler.local_inference.glm import GLMHandler
 from bfcl_eval.model_handler.local_inference.granite import (
@@ -1268,6 +1269,18 @@ local_inference_model_map = {
         org="Google",
         license="gemma-terms-of-use",
         model_handler=GemmaHandler,
+        input_price=None,
+        output_price=None,
+        is_fc_model=False,
+        underscore_to_dot=False,
+    ),
+    "RedHatAI/gemma-4-31B-it-NVFP4": ModelConfig(
+        model_name="RedHatAI/gemma-4-31B-it-NVFP4",
+        display_name="Gemma-4-31B-it-NVFP4 (Prompt)",
+        url="https://huggingface.co/RedHatAI/gemma-4-31B-it-NVFP4",
+        org="RedHatAI",
+        license="gemma-terms-of-use",
+        model_handler=Gemma4Handler,
         input_price=None,
         output_price=None,
         is_fc_model=False,
