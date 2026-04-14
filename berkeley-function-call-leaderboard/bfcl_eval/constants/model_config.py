@@ -1066,6 +1066,33 @@ api_inference_model_map = {
         is_fc_model=False,
         underscore_to_dot=False,
     ),
+    # Qwen3.5-9B AWQ via custom vLLM endpoint (OpenAI-compatible).
+    # Requires OPENAI_BASE_URL=http://<host>:18001/v1 and OPENAI_API_KEY=<any>.
+    # vLLM must serve with --served-model-name including "QuantTrio/Qwen3.5-9B-AWQ".
+    "qwen35-9b-awq-FC": ModelConfig(
+        model_name="QuantTrio/Qwen3.5-9B-AWQ",
+        display_name="Qwen3.5-9B-AWQ (FC, vLLM OpenAI)",
+        url="https://huggingface.co/QuantTrio/Qwen3.5-9B-AWQ",
+        org="Alibaba",
+        license="apache-2.0",
+        model_handler=OpenAICompletionsHandler,
+        input_price=None,
+        output_price=None,
+        is_fc_model=True,
+        underscore_to_dot=True,
+    ),
+    "qwen35-9b-awq": ModelConfig(
+        model_name="QuantTrio/Qwen3.5-9B-AWQ",
+        display_name="Qwen3.5-9B-AWQ (Prompt, vLLM OpenAI)",
+        url="https://huggingface.co/QuantTrio/Qwen3.5-9B-AWQ",
+        org="Alibaba",
+        license="apache-2.0",
+        model_handler=OpenAICompletionsHandler,
+        input_price=None,
+        output_price=None,
+        is_fc_model=False,
+        underscore_to_dot=False,
+    ),
     "qwq-32b-FC": ModelConfig(
         model_name="qwq-32b",
         display_name="QwQ-32B (FC)",

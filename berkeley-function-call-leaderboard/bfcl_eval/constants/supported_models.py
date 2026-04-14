@@ -92,6 +92,8 @@ SUPPORTED_MODELS = [
     "qwen3-30b-a3b-instruct-2507",
     "qwen3-235b-a22b-instruct-2507-FC",
     "qwen3-235b-a22b-instruct-2507",
+    "qwen35-9b-awq-FC",
+    "qwen35-9b-awq",
     "qwq-32b-FC",
     "qwq-32b",
     "xiaoming-14B",
